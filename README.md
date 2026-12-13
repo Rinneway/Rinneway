@@ -17,17 +17,17 @@
 
 ## 🧑‍💻 About me
 
-- 🐍 Junior Full-stack developer focused on **backend services**, **LLM agents**, **prompt engineering** and **frontend&UI**
-- 🤖 I build agents that check themselves: structured output, source grounding, rule checks in code, evaluation with LLM judges
-- 🎮 Side projects: desktop apps and games, Telegram bots
-- 📫 The fastest way to reach me is [Telegram](https://t.me/riNN_dev)
+- Junior Full-stack developer focused on **backend services**, **LLM agents**, **prompt engineering** and **frontend&UI**
+- I build agents that check themselves: structured output, source grounding, rule checks in code, evaluation with LLM judges
+- Side projects: desktop apps and games, Telegram bots
+- The fastest way to reach me is [Telegram](https://t.me/riNN_dev)
 
 ## 🚀 Featured projects
 
 <table>
   <tr>
     <td>
-      <h3><a href="https://github.com/Rinneway/refract">🔭 Refract</a></h3>
+      <h3><a href="https://github.com/Rinneway/refract"> Refract</a></h3>
       A traceable LLM agent that turns a news event into a grounded, personalised insight for a company,
       a sole proprietor or a private individual. Every statement is tagged as a fact, an institutional view,
       an AI inference or a hypothesis and linked to its sources; code caps the impact level and enforces the
@@ -41,11 +41,10 @@
       <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" />
     </td>
   </tr>
-  <!--
-  TODO backend project
+  
   <tr>
     <td>
-      <h3><a href="https://github.com/ZeroDDP/synex">⚡ Synex</a> <sub>· backend</sub></h3>
+      <h3><a href="https://github.com/ZeroDDP/synex"> Synex</a> <sub>· backend</sub></h3>
       Short description of the project: what problem it solves and for whom.
       <br/><br/>
       <b>My part — backend:</b>
@@ -60,7 +59,7 @@
       <img src="https://img.shields.io/badge/Docker-0db7ed?style=flat-square&logo=docker&logoColor=white" />
     </td>
   </tr>
-  -->
+
   <!--
   TODO frontend project
   <tr>
